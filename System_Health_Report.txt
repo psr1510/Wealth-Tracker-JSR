@@ -1,6 +1,6 @@
 ==================================================
  🏥 MASTER SYSTEM DIAGNOSTIC REPORT
- 📅 Generated on: 10-Dec-2026 06:36:12 AM
+ 📅 Generated on: 14-Dec-2026 07:36:07 PM
 ==================================================
 
 --- 1. GLOBAL METADATA FRACTURE CHECK ---
@@ -8,11 +8,11 @@
 
 --- 2. TIME MACHINE CALENDAR CHECK ---
 🚨 NO NAV DATA : AMFI [147946] | Bandhan Small Cap Fund-Direct Plan-
-   -> Latest Trade: 2026-11-11 | Warehouse has NEVER downloaded this NAV!
+   -> Latest Trade: 2026-12-10 | Warehouse has NEVER downloaded this NAV!
 🚨 NO NAV DATA : AMFI [127042] | Motilal Oswal Midcap Fund - Direct 
-   -> Latest Trade: 2026-11-11 | Warehouse has NEVER downloaded this NAV!
+   -> Latest Trade: 2026-12-10 | Warehouse has NEVER downloaded this NAV!
 🚨 NO NAV DATA : AMFI [122639] | Parag Parikh Flexi Cap Fund - Direc
-   -> Latest Trade: 2026-11-11 | Warehouse has NEVER downloaded this NAV!
+   -> Latest Trade: 2026-12-10 | Warehouse has NEVER downloaded this NAV!
 
 Total Lagging Funds: 3
 
